@@ -29,3 +29,5 @@ Bob and Jane both know where they are - and it's not a place they feel great abo
 
 Let's put them someplace where they feel more at home (and reset their memories, so they aren't surprised by the change in locale) - their farm!
 ![image](https://github.com/cswendrowski/FoundryVTT-Intelligent-NPCs/assets/15639841/fb27143f-cdc7-456e-b3f7-ebcf86b968e4)
+
+There you have it - even simple Bob can have quite complex interactions because he has context about who he is, who he's talking to, and where he is. 
