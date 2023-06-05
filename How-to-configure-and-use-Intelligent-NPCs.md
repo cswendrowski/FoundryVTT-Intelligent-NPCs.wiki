@@ -6,6 +6,8 @@
 
 To obtain an API key, please send me a message on either Patreon or Discord and I will issue you one. Once you have one, you don't need to get a new one. You only need to set one key in the settings for the whole world. You may share a key with your friends, but note that their usage will count against your cap.
 
+_Note: The API key in a screenshot is a local test one, so don't waste your time trying to copy it for your own use_
+
 ## Maximum Back-and-Forth
 
 Intelligent NPCs can talk to each other, and normally will end their own conversations naturally. Sometimes, though, they decide to talk for a long time - this setting will enforce a max cap on how many times the same two NPCS can talk to each other in one unbroken conversation
