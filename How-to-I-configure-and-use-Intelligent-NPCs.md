@@ -1,0 +1,18 @@
+# Configure
+
+![image](https://github.com/cswendrowski/FoundryVTT-Intelligent-NPCs/assets/15639841/2afed138-0965-44f1-aff6-122616b59126)
+
+## API Key
+
+To obtain an API key, please send me a message on either Patreon or Discord and I will issue you one. Once you have one, you don't need to get a new one. You only need to set one key in the settings for the whole world. You may share a key with your friends, but note that their usage will count against your cap.
+
+## Maximum Back-and-Forth
+
+Intelligent NPCs can talk to each other, and normally will end their own conversations naturally. Sometimes, though, they decide to talk for a long time - this setting will enforce a max cap on how many times the same two NPCS can talk to each other in one unbroken conversation
+
+# Usage
+
+Select your token (or none, for GM) and target the NPC you want to talk to
+![](https://user-images.githubusercontent.com/15639841/243220878-83567f80-c261-4b63-a56c-f4769c4a2025.png)
+
+Type a message in the Chat Log. Feel free to be expressive! The NPC will "think", then should respond pretty shortly.
