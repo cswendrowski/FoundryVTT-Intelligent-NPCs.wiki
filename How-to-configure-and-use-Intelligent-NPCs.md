@@ -14,6 +14,12 @@ Intelligent NPCs can talk to each other, and normally will end their own convers
 
 # Usage
 
+## Configuring a Token
+From a token, click "Intelligent NPCs" in the header, then from the dialog that opens, pick a Journal Page for the NPC you want to use for that token. That token will then be configured to act as that Intelligent NPC.
+
+![](https://media.discordapp.net/attachments/1121994300293664788/1122005616400015451/image.png?width=962&height=503)
+
+## Talking to an Intelligent NPC
 Select your token (or none, for GM) and target the NPC you want to talk to
 ![](https://user-images.githubusercontent.com/15639841/243220878-83567f80-c261-4b63-a56c-f4769c4a2025.png)
 
