@@ -14,6 +14,19 @@ Intelligent NPCs can talk to each other, and normally will end their own convers
 
 # Usage
 
+## Configuring a Page
+
+To create and setup a new Intelligent NPC, inside of a Journal Entry, create a new Page with the name of your NPC:
+![image](https://github.com/cswendrowski/FoundryVTT-Intelligent-NPCs/assets/15639841/22a82dee-8fcb-42d7-9d88-4ae093f2e5d5)
+
+In the top right of that Page's edit application, click "Sheet" and swap "This Sheet" to "Intelligent NPC Configuration"
+![image](https://github.com/cswendrowski/FoundryVTT-Intelligent-NPCs/assets/15639841/668fdea9-bbac-4d10-95e4-8daf526f7884)
+
+The edit sheet should swap. You can now configure the fields, and click the image block to change the image
+
+![image](https://github.com/cswendrowski/FoundryVTT-Intelligent-NPCs/assets/15639841/bd59c101-44c3-4aeb-b663-54fde40ee324)
+
+
 ## Configuring a Token
 From a token, click "Intelligent NPCs" in the header, then from the dialog that opens, pick a Journal Page for the NPC you want to use for that token. That token will then be configured to act as that Intelligent NPC.
 
