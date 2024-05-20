@@ -1,5 +1,7 @@
 Transcription is a new feature powered by our website, allowing you to use your voice to talk to our Intelligent NPCs! Each transcribed message costs one message per minute of audio, rounded up. All players in the world bill to the same API key set in the world setting.
 
+This feature also works on mobile!
+
 Here's how you can get started:
 
 # Connecting
