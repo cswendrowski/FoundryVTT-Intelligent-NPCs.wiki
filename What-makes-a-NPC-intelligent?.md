@@ -10,3 +10,9 @@ This is the core identity of your NPC. It includes their personality, which guid
 The target context refers to the characters that the NPC is interacting with, the 'targets' of their actions or dialogues. This includes generally available information about the target that everyone in town knows. Is the target notorious in town or a new face? Are they known for their heroic deeds or infamous exploits? This context enables the NPC to react realistically and meaningfully to the target.
 
 Each of these contexts interweaves to create an immersive, engaging, and responsive NPC. They can adapt to the shifting dynamics of the scene, evolve in line with their experiences, and react in tune with their understanding of the target. This comprehensive understanding of context helps the NPCs to enrich your TTRPG adventures and bring your stories to life. So, prepare to be enchanted by their depth, dynamism, and realism. Let the adventure begin!
+
+# A diagram to help understand the layers of context
+
+Our context has grown quite layered as we've expanded, so we've made the following diagram to help understand the layers:
+
+![context hierarchy](https://github.com/cswendrowski/FoundryVTT-Intelligent-NPCs/assets/15639841/1a173530-ad58-4ded-a958-7ed8579b17dd)
